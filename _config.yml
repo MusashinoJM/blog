@@ -24,7 +24,7 @@ description: >- # this means to ignore newlines until "baseurl:"
   DA3Gの個人用ブログです。乗車記とか忘備録とかを書こうと思います。
 baseurl: "/" # the subpath of your site, e.g. /blog
 url: "https://MusashinoJM.github.io/blog" # the base hostname & protocol for your site, e.g. http://example.com
-twitter_username: Musashino_JM
+twitter_username: DA3G_
 github_username:  MusashinoJM
 
 # Build settings
